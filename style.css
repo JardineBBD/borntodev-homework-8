@@ -1,0 +1,88 @@
+body{
+    background-color: #AEB784;
+}
+
+.title{
+    text-align: center;
+    display: block;
+    padding: 20px;
+    background-color: #41431B;
+    color: #F8F3E1;
+    width: 250px;
+    margin-top: 80px;
+    margin-right: auto;
+    margin-left: auto;
+    border: 3px solid #F8F3E1;
+    border-radius: 50px;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+
+#taskInput{
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+    border: 2px solid #41431B;
+    font-size: large;
+}
+
+#addTaskButton{
+    padding: 10px 20px;
+    background-color: #41431B;
+    color: #F8F3E1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: large;
+}
+
+
+.result_list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+li{
+    font-size: 30px;
+    background-color: #E3DBBB;
+    color: #41431B;
+    border: 3px solid #41431B;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    width: 300px;
+}
+
+.done_button{
+    padding: 10px 20px;
+    font-size: 30px;
+    background-color: #41431B;
+    color: #F8F3E1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: large;
+}
+
+.task_list li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px;
+}
+
+.completed span{
+    text-decoration: line-through;
+}
